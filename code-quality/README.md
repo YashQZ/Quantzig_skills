@@ -1,0 +1,1 @@
+# Code quality skills\n\nAdd reviewed upstream skill directories here. Update the root catalogue with source, licence, version and test status.\n
